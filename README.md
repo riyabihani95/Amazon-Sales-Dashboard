@@ -13,6 +13,6 @@ Key Features:
 
 Tools Used: Power BI, Power Query, DAX
 
-https://github.com/riyabihani95/Amazon-Sales-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png
+![Dashboard Preview](https://github.com/riyabihani95/Amazon-Sales-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png)
 
 
